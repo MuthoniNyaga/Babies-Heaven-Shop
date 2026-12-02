@@ -35,6 +35,9 @@ class ApiService {
       _post('signup.php',
           {'username': username, 'email': email, 'password': password, 'role': role});
 
+  static Future<Map<String, dynamic>> requestPasswordReset(String email) =>
+      _post('request_password_reset.php', {'email': email});
+
   static Future<Map<String, dynamic>> getProducts() => _get('products.php');
 
   static Future<Map<String, dynamic>> addProduct({

@@ -5,9 +5,9 @@ import 'controllers/product_controller.dart';
 import 'controllers/cart_controller.dart';
 import 'controllers/order_controller.dart';
 import 'controllers/admin_controller.dart';
-import 'pages/login_page.dart';
-import 'pages/user_shell.dart';
-import 'pages/admin_shell.dart';
+import 'views/login_page.dart';
+import 'views/user_shell.dart';
+import 'views/admin_shell.dart';
 import 'utils/constants.dart';
 
 void main() async {
