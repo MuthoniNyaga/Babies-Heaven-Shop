@@ -46,7 +46,7 @@ class _LoginPageState extends State<LoginPage> {
                   const SizedBox(height: 8),
                   Center(
                     child: ConstrainedBox(
-                      constraints: const BoxConstraints(maxWidth: 480),
+                      constraints: const BoxConstraints(maxWidth: 400),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
@@ -58,7 +58,7 @@ class _LoginPageState extends State<LoginPage> {
                                   color: AppColors.pink),
                             ),
                           ),
-                          const SizedBox(height: 14),
+                          const SizedBox(height: 12),
                           TextField(
                             controller: _password,
                             obscureText: _hide,

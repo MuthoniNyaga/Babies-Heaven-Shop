@@ -37,11 +37,11 @@ class _SignupPageState extends State<SignupPage> {
               padding: const EdgeInsets.all(24),
               child: Center(
                 child: ConstrainedBox(
-                  constraints: const BoxConstraints(maxWidth: 480),
+                  constraints: const BoxConstraints(maxWidth: 400),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      const Center(child: LogoHeader(size: 160)),
+                      const Center(child: LogoHeader(size: 120)),
                       const SizedBox(height: 16),
                       const Center(
                         child: Text('Create your account',
@@ -72,7 +72,7 @@ class _SignupPageState extends State<SignupPage> {
                               Icon(Icons.person_outline, color: AppColors.pink),
                         ),
                       ),
-                      const SizedBox(height: 14),
+                      const SizedBox(height: 12),
                       TextField(
                         controller: _email,
                         keyboardType: TextInputType.emailAddress,
@@ -82,7 +82,7 @@ class _SignupPageState extends State<SignupPage> {
                               Icon(Icons.email_outlined, color: AppColors.pink),
                         ),
                       ),
-                      const SizedBox(height: 14),
+                      const SizedBox(height: 12),
                       TextField(
                         controller: _password,
                         obscureText: _hide,
@@ -105,7 +105,7 @@ class _SignupPageState extends State<SignupPage> {
                             onPressed: () => auth.signup(_username.text,
                                 _email.text, _password.text, _role),
                           )),
-                      const SizedBox(height: 16),
+                      const SizedBox(height: 12),
                       Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
@@ -117,7 +117,7 @@ class _SignupPageState extends State<SignupPage> {
                                 style: TextStyle(
                                     color: AppColors.blue,
                                     fontWeight: FontWeight.bold,
-                                    fontSize: 15)),
+                                    fontSize: 16)),
                           ),
                         ],
                       ),
@@ -137,16 +137,16 @@ class _SignupPageState extends State<SignupPage> {
     return GestureDetector(
       onTap: () => setState(() => _role = value),
       child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 14),
+        padding: const EdgeInsets.symmetric(vertical: 16),
         decoration: BoxDecoration(
           color: selected ? color : Colors.white,
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(8),
           border: Border.all(color: color, width: 2),
         ),
         child: Column(
           children: [
             Icon(icon, color: selected ? Colors.white : color),
-            const SizedBox(height: 4),
+            const SizedBox(height: 8),
             Text(label,
                 style: TextStyle(
                     fontWeight: FontWeight.bold,
