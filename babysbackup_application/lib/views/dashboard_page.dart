@@ -42,7 +42,7 @@ class DashboardPage extends StatelessWidget {
                   children: [
                     _ContactRow(Icons.phone, 'Phone', shopPhone),
                     _ContactRow(Icons.email, 'Email', shopEmail),
-                    _ContactRow(Icons.location_on, 'Location', shopLocation),
+                 
                   ],
                 ),
               ),
